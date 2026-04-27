@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Libre Baskerville", serif;
+}
+.container{
+max-width: 1440px;
+margin: 0 auto;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 60px;
+    background-color: rgba(255, 255, 255, 1);
+}
+.search{
+    width: 880px;
+height: 40px;
+padding: 8px 16px;
+gap: 8px;
+border-radius: 40px;
+border:1px solid rgba(204, 204, 204, 1);
+}
+.nav-2{
+    display: flex;
+    gap: 8px;
+    padding: 16px 120px;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 1);
+}
+.nav-2_a{
+    color: rgba(51, 51, 51, 1);
+    font-family: Inter;
+font-weight: 600;
+font-size: 16px;
+line-height: 24px;
+text-align: center;
+}
+.greeting{
+    display: flex;
+    margin-top: 20px;
+    background-color: rgba(255, 255, 255, 1);
+}
+.greeting-info{
+    width: 720px;
+height: 454px;
+padding: 80px 40px;
+gap: 24px;
+display: flex;
+flex-direction: column;
+align-items: center;
+
+}
+.h1{
+    width: 640px;
+height: 138px;
+font-weight: 700;
+font-style: Bold;
+font-size: 56px;
+text-align: center;
+}
+.green-btn{
+    background-color: rgba(101, 140, 74, 1);
+    width: 158px;
+height: 52px;
+padding: 12px 24px;
+border-radius: 40px;
+border: none;
+color: white;
+font-family: Inter;
+}
+.category{
+    display: flex;
+    padding: 80px 60px;
+    gap: 24px;
+    background-color: rgba(255, 255, 255, 1);
+}
+.three{
+    display: none;
+    width: 24px;
+    height: 24px;
+}
+.cfy{
+font-weight: 700;
+font-style: Bold;
+font-size: 40px;
+line-height: 100%;
+color: rgba(101, 140, 74, 1);
+}
+@media screen and (max-width: 375px) {
+ .three{
+    display: bock;
+ }  
+ .coffee{
+    display: none;
+ } 
+ .greeting-info{
+    background-image: url(./images/container.png);
+    background-repeat: no-repeat;
+    width: 375px;
+    height: 442px;
+ }
+
+ .description-info{
+padding: 80px 40px;
+gap: 24px;
+background-color: rgba(255, 255, 255, 1);
+opacity: 0.8;
+ }
+ .nav-2{
+    display: none;
+ }
+ .three{
+    display: block;
+    padding: 12px 16px;
+ }
+ .nav-holder{
+    display: flex;
+    flex-direction: column;
+ }
+}
